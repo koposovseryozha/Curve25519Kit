@@ -18,6 +18,7 @@ Pod::Spec.new do |spec|
   spec.framework    = 'Security'
   spec.public_header_files = "Classes/*.h"
   spec.requires_arc = true
+  spec.pod_target_xcconfig = { 'HEADER_SEARCH_PATHS' => '$(PODS_ROOT)/LibSignalClient/swift/Sources/SignalFfi', 'OTHER_SWIFT_FLAGS' => '$(inherited) -Xcc -I$(PODS_ROOT)/LibSignalClient/swift/Sources/SignalFfi' }
   spec.ios.deployment_target = "12.2"
 
   spec.dependency 'CocoaLumberjack'
