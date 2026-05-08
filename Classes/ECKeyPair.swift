@@ -110,11 +110,11 @@ private class ECKeyPairImpl: ECKeyPair {
         return Data(identityKeyPair.privateKey.generateSignature(message: data))
     }
 
-    override var publicKey: Data {
+    var publicKey: Data {
         return Data(identityKeyPair.publicKey.keyBytes)
     }
 
-    override var privateKey: Data {
+    var privateKey: Data {
         return Data(identityKeyPair.privateKey.serialize())
     }
 }
